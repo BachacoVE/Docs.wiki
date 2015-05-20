@@ -13,6 +13,30 @@ El sistema de comentarios puede ser usado para este propósito, pero sería incl
     * 1 Python style guide
     * 2   OpenERP Specific Guidelines
     * 3   Automated YAML Tests Guideline
+  * Documentation Guidelines
+    * Useful and concise documentation
+  * Contribution Guidelines
+    * Bug reporting
+    * Merge Proposals & Patches
+    * Using shared repositories to speed up branch management
+  * Useability Guidelines
+  * Localization Guidelines
+    * Contents of a localization module
+    * Generic Guidelines
+    * Account Types Guidelines (account.account.type)
+    * Chart of Accounts Guidelines (account.account.template)
+    * Chart of Tax Codes Guidelines (account.tax.code.template)
+    * Chart Template Guidelines account.chart.template
+    * Taxes Guidelines (account.tax.template)
+    * Fiscal positions Guidelines (account.fiscal.position.template)
+    * Modules dependencies Guidelines
+    * Specific reports Guidelines
+
+
+
+
+
+
 
 
 
