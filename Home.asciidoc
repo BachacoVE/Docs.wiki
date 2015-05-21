@@ -10,7 +10,7 @@ Como parte del Proceso de Revisión de Calidad, todos están invitados a referen
 El sistema de comentarios puede ser usado para este propósito, pero sería incluso mejor actualizar directamente la fuente de esta documentación (ver la guía de contribución).
 
   * Líneas Guía de Codificación
-    * 1 Guía de estilo Python
+  * 1 Guía de estilo Python
     * 2 Líneas Guía específicas de OpenERP
     * 3 Líneas Guía de pruebas automatizadas YAML
   * Líneas guía de Documentación
