@@ -1,4 +1,4 @@
-#OpenERP Code Guidelines
+# OpenERP Code Guidelines
 (Traducido de: https://doc.odoo.com/contribute/15_guidelines)
 
 La siguiente lista de líneas guía (guidelines) constituye una referencia clave para todos los involucrados en la comunidad OpenERP [En este caso, bachacove =)]. Cada nuevo contribuyente debe leerlo antes de iniciar el proceso de contribución, de manera que permita mantener el alto nivel de mejoras de calidad en OpenERP.
@@ -41,7 +41,8 @@ Ambas secciones son un "DEBE LEER" para cada desarrollador y contribuyente de Op
 Como una regla introductoria, siempre deberías tener en mente lo siguiente:
 
 ----
-Cada línea que escribas será escrita solo una vez, pero leída muchas veces por otros (incluyendote a ti)
+Cada línea que escribas será escrita solo una vez,
+pero leída muchas veces por otros (incluyendote a ti)
 ----
 
 A riesgo de enfatizar lo obvio, esto significa que mientras se sigan las otras líneas guía, deberías usar tu mejor juicio de manera que se pueda alcanzar la mejor legibilidad. Y si escribir código legible requiere un esfuerzo adicional, vale la pena mil veces.
