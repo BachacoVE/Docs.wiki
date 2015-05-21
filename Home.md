@@ -9,21 +9,21 @@ Como parte del Proceso de Revisión de Calidad, todos están invitados a referen
 
 El sistema de comentarios puede ser usado para este propósito, pero sería incluso mejor actualizar directamente la fuente de esta documentación (ver la guía de contribución).
 
-  * Coding Guidelines
-    * 1 Python style guide
-    * 2   OpenERP Specific Guidelines
-    * 3   Automated YAML Tests Guideline
-  * Documentation Guidelines
-    * Useful and concise documentation
-  * Contribution Guidelines
-    * Bug reporting
-    * Merge Proposals & Patches
-    * Using shared repositories to speed up branch management
-  * Useability Guidelines
-  * Localization Guidelines
-    * Contents of a localization module
-    * Generic Guidelines
-    * Account Types Guidelines (account.account.type)
+  * Líneas Guía de Codificación
+    * 1 Guía de estilo Python
+    * 2 Líneas Guía específicas de OpenERP
+    * 3 Líneas Guía de pruebas automatizadas YAML
+  * Líneas guía de Documentación
+    * Documentación útil y concisa
+  * Líneas Guía de Contribución
+    * Reporte de Bug
+//  * Merge Proposals & Patches //
+    * Usando repositorios compartidos para acelerar la gestión de ramas
+  * Líneas guía de usabilidad
+  * Líneas guía de Localización
+    * Contenidos de un módulo de localización
+    * Líneas guía genéricas
+    * Líneas guía de Tipos de Cuentas (account.account.type)
     * Chart of Accounts Guidelines (account.account.template)
     * Chart of Tax Codes Guidelines (account.tax.code.template)
     * Chart Template Guidelines account.chart.template
@@ -31,14 +31,6 @@ El sistema de comentarios puede ser usado para este propósito, pero sería incl
     * Fiscal positions Guidelines (account.fiscal.position.template)
     * Modules dependencies Guidelines
     * Specific reports Guidelines
-
-
-
-
-
-
-
-
 
 ## Guía de Estilo Python
 Además de estas líneas guía (guidelines), también prodrías encontrar interesante el siguiente enlace:
