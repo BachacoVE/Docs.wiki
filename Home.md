@@ -32,7 +32,18 @@ El sistema de comentarios puede ser usado para este propósito, pero sería incl
     * Modules dependencies Guidelines
     * Specific reports Guidelines
 
-## Guía de Estilo Python
+## Líneas Guía de Codificación
+
+Esta lista es incrementada por el equipo de Calidad de OpenERP como parte del proceso de revisión de código. Contiene un conjunto de buenas/malas prácticas específicas de OpenERP, así como de una selección de recomendaciones más genéricas de codificación con Python.
+
+Ambas secciones son un "DEBE LEER" para cada desarrollador y contribuyente de OpenERP.
+
+Como una regla introductoria, siempre deberías tener en mente lo siguiente:
+
+    Cada línea que escribas será escrita solo una vez, pero leída muchas veces por otros (incluyendote a ti)
+
+
+### Guía de Estilo Python
 Además de estas líneas guía (guidelines), también prodrías encontrar interesante el siguiente enlace:
 
 *  http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html ( un poco desactulizado pero muy relevante)
