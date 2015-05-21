@@ -40,13 +40,18 @@ Ambas secciones son un "DEBE LEER" para cada desarrollador y contribuyente de Op
 
 Como una regla introductoria, siempre deberías tener en mente lo siguiente:
 
-    Cada línea que escribas será escrita solo una vez, pero leída muchas veces por otros (incluyendote a ti)
+----
+Cada línea que escribas será escrita solo una vez, pero leída muchas veces por otros (incluyendote a ti)
+----
 
+A riesgo de enfatizar lo obvio, esto significa que mientras se sigan las otras líneas guía, deberías usar tu mejor juicio de manera que se pueda alcanzar la mejor legibilidad. Y si escribir código legible requiere un esfuerzo adicional, vale la pena mil veces.
 
-### Guía de Estilo Python
+### 1 Guía de Estilo Python
 Además de estas líneas guía (guidelines), también prodrías encontrar interesante el siguiente enlace:
 
 *  http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html ( un poco desactulizado pero muy relevante)
+
+#### 1.1 Métodos Mágicos
 
 
 
