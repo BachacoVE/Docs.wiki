@@ -17,7 +17,7 @@ El sistema de comentarios puede ser usado para este propósito, pero sería incl
     * Documentación útil y concisa
   * Líneas Guía de Contribución
     * Reporte de Bug
-//  * Merge Proposals & Patches //
+    * Merge Proposals & Patches
     * Usando repositorios compartidos para acelerar la gestión de ramas
   * Líneas guía de usabilidad
   * Líneas guía de Localización
