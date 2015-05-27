@@ -57,7 +57,7 @@ Los métodos mágicos (empiezan y terminan con dos underscores) no deben ser lla
 
 Los métodos mágicos son usados para implementar protocolos específicos y son llamados por ti, bien sea para acceso operador o para alguna operación especial usándolos:
 
-++
+----
 #incorrecto
 levels.__contains__(name)
 #correcto
@@ -66,12 +66,12 @@ name in levels
 kw.__setitem__('nodes',nodes)
 #mucho mejor
 kw['nodes'] = nodes
-++
+----
 
 ###1.2 .clone()
 Raramente necesario (a enos que realmente no tengas idea de que tipo de variable estás intentando clonar), nunca es necesario para colecciones built-in: solo llama al constructor con tu colección existente:
 
-+
+----
 # mal
 new_dict = my_dict.clone()
 #bien
@@ -80,16 +80,16 @@ new_dict = dict(my_dict)
 new_list = old_list.clone()
 # bien
 new_list = list(old_list)
-+
+----
 
 y no clones manualmente, por favor:
-+
+----
 values = []
 for val in view_items:
     values += [val]
 
 #lo sano es
 values = list(view_items)
-+
+----
 
 ###1.3 "Clonar y Actualizar"
