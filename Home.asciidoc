@@ -53,6 +53,17 @@ Además de estas líneas guía (guidelines), también prodrías encontrar intere
 *  http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html ( un poco desactulizado pero muy relevante)
 
 #### 1.1 Métodos Mágicos
+Los métodos mágicos (empiezan y terminan con dos underscores) no deben ser llamados directamente a menos que estés redefiniendo un métdo del mismo nombre.
 
+Los métodos mágicos son usados para implementar protocolos específicos y son llamados por ti, bien sea para acceso operador o para alguna operación especial usándolos:
 
+-#incorrecto
+levels.__contains__(name)
+-#correcto
+name in levels
+-#más que incorrecto
+kw.__setitem__('nodes',nodes)
+-#mucho mejor
+kw['nodes'] = nodes
 
+###1.2 .clone()
