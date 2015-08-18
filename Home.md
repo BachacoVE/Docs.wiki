@@ -1,3 +1,3 @@
 ## Índice
-* [OpenERP Guidelines](../Cayapa-ERP)
+* [OpenERP Guidelines](../OpenERP-Guidelines)
 * [Cayapa ERP](../Cayapa-ERP)
