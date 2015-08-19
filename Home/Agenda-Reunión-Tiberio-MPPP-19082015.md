@@ -1,7 +1,7 @@
 #Agenda con Tiberio:
 
 - Confirmacion del Sitio ?
-- Disponibilidad de Alojamiento ?
+  - Disponibilidad de Alojamiento ?
 - Fecha ?
 - Ocupacion ?
 -- Capacidad de Personas ?.
