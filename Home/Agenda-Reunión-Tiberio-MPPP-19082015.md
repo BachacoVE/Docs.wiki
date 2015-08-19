@@ -1,6 +1,6 @@
 #Agenda con Tiberio:
 1.  Presentación de la propuesta Cayapa ERP
-    [Ver Presentacion](../../blob/master/cayapa-erp/Reuni%C3%B3n%20CCS%20-%2015082015.odp)
+    [Ver Presentacion](../blob/master/cayapa-erp/Reuni%C3%B3n%20CCS%20-%2015082015.odp)
 2.  ¿Qué aspira Menéndez como productos de la Cayapa?
 3.  ¿Quién o quienes serán los enlaces por parte del MPPP?
 4.  ¿Están dispuestos en el MPPP asumir todo el tema Logístico?
