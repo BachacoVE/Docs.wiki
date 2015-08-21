@@ -1,6 +1,6 @@
 #Referencias Documentales
 
-## Odoo Version 8:
+## Odoo Versión 8:
 
 -  [Official odoo v8 Developer docs](https://www.odoo.com/documentation/8.0/) [\[GitHub Source\]](https://github.com/odoo/odoo/tree/8.0/doc)
   - [Tutorials](https://www.odoo.com/documentation/8.0/tutorials.html) | [Setting Up](https://www.odoo.com/documentation/8.0/setup.html) | [Reference](https://www.odoo.com/documentation/8.0/reference.html) | [Web Service API](https://www.odoo.com/documentation/8.0/api_integration.html) | [Business Mementoes](https://www.odoo.com/documentation/8.0/business.html)
