@@ -10,3 +10,6 @@
 -  [Odoo's New v8 API Guidelines](http://odoo-new-api-guide-line.readthedocs.org/) [GitHub Source](https://github.com/nbessi/odoo_new_api_guideline) | PDF | OpenDays video]
 -  OpenERP v8 Book [Launchpad Source] (Community written)
 -  Official odoo How-To docs (Community written, odoo approved)
+
+## Para Artículos
+[Trabajadores de PDVSA rotundamente opuestos a que empresa alemana SAP controle sus sistemas informáticos] (http://www.aporrea.org/actualidad/n238857.html) (Por Luigino Bracci)
