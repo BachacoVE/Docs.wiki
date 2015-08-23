@@ -12,4 +12,4 @@
 -  Official odoo How-To docs (Community written, odoo approved)
 
 ## Para Artículos
-[Trabajadores de PDVSA rotundamente opuestos a que empresa alemana SAP controle sus sistemas informáticos] (http://www.aporrea.org/actualidad/n238857.html) (Por Luigino Bracci)
+-  [Trabajadores de PDVSA rotundamente opuestos a que empresa alemana SAP controle sus sistemas informáticos] (http://www.aporrea.org/actualidad/n238857.html) (Por Luigino Bracci)
