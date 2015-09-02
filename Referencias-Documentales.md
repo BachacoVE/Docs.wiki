@@ -1,7 +1,12 @@
 #Referencias Documentales
 
 ## Odoo Versión 8:
+### En español y en Venezuela
+-  [Satélite Guayana](https://sateliteguayana.wordpress.com/category/odoo/)
+-  [Juventud Productiva Bicentenaria](http://juventudproductivabicentenaria.blogspot.com/)
 
+
+### En inglés
 -  [Official odoo v8 Developer docs](https://www.odoo.com/documentation/8.0/) [\[GitHub Source\]](https://github.com/odoo/odoo/tree/8.0/doc)
   - [Tutorials](https://www.odoo.com/documentation/8.0/tutorials.html) | [Setting Up](https://www.odoo.com/documentation/8.0/setup.html) | [Reference](https://www.odoo.com/documentation/8.0/reference.html) | [Web Service API](https://www.odoo.com/documentation/8.0/api_integration.html) | [Business Mementoes](https://www.odoo.com/documentation/8.0/business.html)
 -  Official odoo v8 Website Designer docs (Crowdfunding [campaign written](https://www.indiegogo.com/projects/bootstrap-themes-for-odoo-cms/x/8816515#home))
