@@ -1,10 +1,10 @@
 # Proyecto y Colectivo Nacional de Tecnologías Libres BachacoVE
-# Aportes para la Construcción, vía Telegram
+## Aportes para la Construcción, vía Telegram
 
-## Recopilación de Propuestas y Reflexiones de Agosto 2015
+### Recopilación de Propuestas y Reflexiones de Agosto 2015
 
 
-Sobre la necesidad de ser Poder Popular “Organizado, Planificado”
+#### Sobre la necesidad de ser Poder Popular “Organizado, Planificado”
 
 HermanXs, se vienen días en los que nos toca mostrar que no somos "un Partner Odoo, y por qué no lo somos", se vienen los días en los que nos toca mostrar que "No tenemos -el ERP- del estado, y por que no lo tenemos"... se vienen los dias en los que debemos ser fuertes y firmes en nuestros argumentos, "candidos como la liebre, pero astutos como la serpiente".
 
@@ -32,7 +32,7 @@ Nuestra lucha NO es instrumental sobre Python y PostgreSQL, nuestra batalla es p
 Pero si nuevamente, somos ingenuos, peleones, talibanistas, picaos, reactivos... la inercia de la masa socio-tecnológica en reposo que pretendemos activar, mas la férrea oposicion interna, que a nuestras fuerzas de transformación colocaran las Gcias TIC anti-SL, acabaran por diezmar nuevamente la Fortaleza, que en nuestra unión, disciplina y convicciones residen.
 
 
-El PIIMEL (“Plan Interinstitucional de Migración a ERP Libres”) como Plan Estratégico
+#### El PIIMEL (“Plan Interinstitucional de Migración a ERP Libres”) como Plan Estratégico
 
 El llamado es a comenzar la Construcción Estratégica del PIIMEL, por primera vez en la Historia, HAN MORDIDO EL ANZUELO, por primera vez en la historia de la Lucha Comunitaria, la Agenda para el logro de una Propuesta ERP Libre, la llevamos nosotros.
 
