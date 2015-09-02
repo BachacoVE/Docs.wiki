@@ -43,7 +43,7 @@ Es un asunto de Voluntades, no de Lineas de Codigo. Por favor hermanXs, NO OLVID
 Hay mucho que acordar entre nosotrXs de aqui a ese dia, para ser un Bloque Solido, Compacto aun en nuestras Heterogeneidades, y que de estas, nos Fortalezcamos.
 
 
-Sobre la argumentación de uno (o más) ERP Libre para Venezuela
+#### Sobre la argumentación de uno (o más) ERP Libre para Venezuela
 
 Detras del ERP Libre VE, hay:
 
@@ -59,7 +59,7 @@ Vale la pena el esfuerzo,
 Vale la pena el esfuerzo!
 
 
-Sobre la Base o Sustento Estratégico y Legal de nuestra Acción
+#### Sobre la Base o Sustento Estratégico y Legal de nuestra Acción
 
 Invito a todas y todos a leer y apropiar en el Discurso del Colectivo, el Objetivo Historico 2.5.6.4 de nuestra Ley del Plan de la Patria 2013-2019:
 
@@ -97,7 +97,7 @@ Y de lo estratégico para la Construcción de una nueva GeoPolítica, objetivo 4
 Y el que todavia crea que el SwPrivativo o Libre no tiene un carajo que ver con Capitalismo o Socialismo, le invito a leer un poco sobre "Plus valia" en la actividad económica... y luego se regale una visita a la pagina de FORBES, consulte la lista de los 5 hombres mas millonarios del mundo, y encontrara a Bill Gates (Microsoft) de 1° y a Larry Ellison (Oracle) de 3°. "Oh my God, pero cómo es posible... el Sw Privartivo es la actividad económica de mayor plusvalia!! Pero no importa, me iria demasiado ser Bill o Larry".
 
 
-Sobre la atención a las Interfaces Comunicacionales (Institucionales y  Comunitarias)
+#### Sobre la atención a las Interfaces Comunicacionales (Institucionales y  Comunitarias)
 
 EstimadXs, con iniciativas como la de CONATI, los planes que se adelantan con MPP Planificación, y en base a los niveles de construcción colectiva que hemos venido madurando, han comenzado a abrirse INTERFACES COMUNICACIONALES hacia la Institucionalidad y la Comunidad.
 
@@ -112,12 +112,12 @@ Planteo que de aqui a la Cayapa (y como una Mesa de la Cayapa interna) se debata
 Plantearia que Victor sea el administrador de la cuenta, y que un "consejo editor colectivo" conformado por Jorge Escalona, Germana, Juan Pablo Rodríguez, Marcos Salazar, Kenny Ossa y Francisco Vielma coopere en la concepción de la "Línea Editorial" y todos aportemos a generar Twits PERTINENTES para esa cuenta.
 
 
-Sobre la necesidad de Construir Plataforma Formativa Remota y de Socialización
+#### Sobre la necesidad de Construir Plataforma Formativa Remota y de Socialización
 
 También aprovecho la oportunidad para compartir la MUY GRATA NOTICIA de que acabamos de activar el Mecanismo de AUDITORIA de BDs OpenERP en el Servidor de Producción de INCES, siendo esto no solo un hito en la institución, sino uno de los mas utiles aportes que desde BachacoVE, le hemos hecho a la Comunidad Internacional de Usuarios y Desarrolladores OpenERP/Odoo
 
 
-Sobre las Propuestas Estructurantes para las Cayapas BachacoVE
+#### Sobre las Propuestas Estructurantes para las Cayapas BachacoVE
 
 Bueno, alli tenemos otra propuesta de:
 
