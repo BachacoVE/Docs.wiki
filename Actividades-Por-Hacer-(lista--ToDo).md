@@ -10,3 +10,6 @@ Ahora, yo creo que hay es que diseñar herramientas gráficas que te faciliten l
 Víctor, los proyectos se deben publicar en un sistema de gestión de versiones desde el arranque.
 Han trabajado con Emmet?  Otra a probar sería extender Emmet para las vistas de Odoo
 Debemos crear manuales sobre como iniciar un modulo- 
+-  Hacer la 1era cayapa BachacoVe
+- hacer el foro institucional
+- hacer la primera cayapa del erp
