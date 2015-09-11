@@ -1,4 +1,4 @@
-# Desactivar las opciones de **Crear "foo"** y **Crear y Editar**
+## Desactivar las opciones de **Crear "foo"** y **Crear y Editar** de un Many2one
 tomado de: http://ludwiktrammer.github.io/odoo/form-widgets-many2one-fields-options-odoo.html
 
 Opciones:
