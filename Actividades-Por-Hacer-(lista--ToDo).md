@@ -13,3 +13,4 @@ Debemos crear manuales sobre como iniciar un modulo-
 -  Hacer la 1era cayapa BachacoVe
 - hacer el foro institucional
 - hacer la primera cayapa del erp
+- Artículo sobre la pertinencia del curriculo en las universidades (especialmente misión sucre) en matería tecnológica
